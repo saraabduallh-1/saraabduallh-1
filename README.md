@@ -2,11 +2,11 @@
 
 I'm an AI engineer in Riyadh working on Arabic NLP. I like taking a problem all the way from the research question to something people actually use, which means building the data, training and testing the models, and getting the result into real products.
 
-Right now I'm an AI/NLP intern at the **King Salman Global Academy for Arabic Language**, and I'm also working on research with **SDAIA** on Arabic prompting for AI-generated UI. I'm looking for roles as an **AI Engineer**, **NLP Engineer**, **Applied AI Researcher**, or **Forward Deployed Engineer**.
+Right now I'm doing my COOP training at the **King Salman Global Academy for Arabic Language**, where I build Arabic AI systems. I'm also working on research with **SDAIA** on Arabic prompting for AI-generated UI. I'm looking for roles as an **AI Engineer**, **NLP Engineer**, **Applied AI Researcher**, or **Forward Deployed Engineer**.
 
 ---
 
-## Work at the Academy
+## COOP training at the King Salman Global Academy for Arabic Language
 
 ### KASS (خصّص): Arabic terminology layer (in production)
 Writers often use general or foreign words where a standard specialized term already exists. KASS finds these words and suggests the right term.
