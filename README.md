@@ -63,7 +63,14 @@ A tool I customized and delivered to several companies for greeting cards, busin
 - **Engineering:** Python, SQL, REST APIs, MCP, Docker, Git, Swift, React Native, JavaScript
 - **Data:** building datasets, cleaning and validating data, designing evaluations, statistical testing
 
-**Certifications:** NVIDIA Accelerated Data Science (in progress), AWS AI & ML Scholars, Apple AI Foundations, AI in UX/UI Design (Tuwaiq Academy)
+## Certifications
+
+- [Fundamentals of Accelerated Computing with CUDA Python](https://learn.nvidia.com/certificates?id=4NyJB2WqQEuxSrzUSBEKww), NVIDIA (2026)
+- [Cloud Computing Engineer](certificates/alibaba-cloud-computing-engineer.png), Alibaba Cloud × Tuwaiq Academy (valid until 2027)
+- [AI in UX/UI Design Bootcamp](https://tuwaiq.edu.sa/validate/POp46aE), Tuwaiq Academy, 100 hours (2026)
+- [Cloud Computing & AI Program](https://tuwaiq.edu.sa/validate/dvEGpkm), Tuwaiq Academy, 30 hours (2025)
+- [Apple Foundation Program](certificates/apple-foundation-program.png), Apple Developer Academy × Tuwaiq Academy (2025)
+- NVIDIA-Certified Professional: Accelerated Data Science (NCP-ADS), in progress
 
 ---
 
