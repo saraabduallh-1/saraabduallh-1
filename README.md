@@ -43,7 +43,7 @@ This project converts Saudi dialect words in a sentence into Modern Standard Ara
 ## Other projects
 
 **[Haseen (حصين): Arabic phishing detection](https://github.com/saraabduallh-1/Arabic_Phishing_Detection.GP)**
-My graduation project, built with a team of three. I was responsible for the dataset and built it from scratch: 11,543 Arabic emails and SMS messages. Our fine-tuned AraBERT model reached 98.18% accuracy and 97.72% recall, compared with 92.08% for a TF-IDF + SVM baseline.
+My graduation project, built with a team of three. I was responsible for the dataset and built it from scratch: 11,543 Arabic emails and SMS messages. After removing duplicates shared between the training and test data, our fine-tuned AraBERT model reached 96.8% accuracy on 871 unseen messages, compared with 91.5% for a TF-IDF + SVM baseline. Combining the two models worked best, at 97.4% accuracy.
 
 **Daleel (دليل): multi-agent training platform**
 A finalist project at the agentX Hackathon. It turns long Arabic operating manuals into short lessons for each job role, with AI-generated video and voice.
