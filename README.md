@@ -1,4 +1,4 @@
-# Hi, I'm Sara Almoubrad
+# Hi, I'm Sara moubrad
 
 I'm an AI engineer in Riyadh working on Arabic NLP. I like taking a problem all the way from the research question to something people actually use, which means building the data, training and testing the models, and getting the result into real products.
 
