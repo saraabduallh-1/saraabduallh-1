@@ -2,7 +2,7 @@
 
 I'm an AI engineer in Riyadh working on Arabic NLP. I like taking a problem all the way from the research question to something people actually use, which means building the data, training and testing the models, and getting the result into real products.
 
-Right now I'm doing my COOP training at the **King Salman Global Academy for Arabic Language**, where I build Arabic AI systems. I'm also working on research with **SDAIA** on Arabic prompting for AI-generated UI. I'm looking for roles as an **AI Engineer**, **NLP Engineer**, **Applied AI Researcher**, or **Forward Deployed Engineer**.
+Right now I'm doing my COOP training at the **King Salman Global Academy for Arabic Language**, where I build Arabic AI systems. I'm also working on research on Arabic prompting for AI-generated UI with **Dr. Wajdi Al-Jadaani, AI Director at SDAIA**. I'm looking for roles as an **AI Engineer**, **NLP Engineer**, **Applied AI Researcher**, or **Forward Deployed Engineer**.
 
 ---
 
