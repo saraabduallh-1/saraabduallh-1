@@ -68,6 +68,7 @@ A tool I customized and delivered to several companies for greeting cards, busin
 - [NVIDIA-Certified Associate: Accelerated Data Science](https://credential.nvidia.com/498cd464-ca8a-494b-a94b-ec3809c8e680), NVIDIA (Dec 2026, valid until 2028)
 - [Fundamentals of Accelerated Computing with CUDA Python](https://learn.nvidia.com/certificates?id=4NyJB2WqQEuxSrzUSBEKww), NVIDIA (2026)
 - [Cloud Computing Engineer](certificates/alibaba-cloud-computing-engineer.png), Alibaba Cloud × Tuwaiq Academy (valid until 2027)
+- [From Zero to Shipped: AI Skills for Software Development](https://extendacademy.sa/certificates/4b9dff12-48f7-4747-bed5-b75834fa66b4), Extend Academy, 21 hours (2026)
 - [AI in UX/UI Design Bootcamp](https://tuwaiq.edu.sa/validate/POp46aE), Tuwaiq Academy, 100 hours (2026)
 - [Cloud Computing & AI Program](https://tuwaiq.edu.sa/validate/dvEGpkm), Tuwaiq Academy, 30 hours (2025)
 - [Apple Foundation Program](certificates/apple-foundation-program.png), Apple Developer Academy × Tuwaiq Academy (2025)
